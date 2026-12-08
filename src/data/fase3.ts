@@ -1,0 +1,95 @@
+import { Phase } from '../types/curriculum';
+
+export const fase3: Phase = {
+  id: 'fase-3',
+  number: 3,
+  title: 'Renda Fixa na Prática',
+  shortTitle: 'Renda Fixa',
+  description:
+    'Como funcionam na prática os títulos públicos, bancários e privados do mercado brasileiro, suas garantias reais e como os preços variam antes do vencimento.',
+  accent: 'amber',
+  stage: 2,
+  topics: [
+    {
+      id: 'tesouro-direto',
+      phaseId: 'fase-3',
+      order: 9,
+      title: 'Tesouro Direto: Selic, Prefixado e IPCA+',
+      shortTitle: 'Tesouro Direto',
+      subtitle:
+        'Entenda as três grandes famílias de títulos públicos federais, quando usar cada uma e como funcionam juros semestrais e prazos.',
+      readingTimeMinutes: 12,
+      iconName: 'Landmark',
+      stage: 2,
+      branchLabel: 'Títulos Públicos',
+      keyTerms: ['tesouro-direto', 'selic', 'ipca', 'marcacao-mercado', 'custodia'],
+      plannedTopics: [
+        'Como funciona o empréstimo ao Tesouro Nacional e o risco soberano',
+        'Tesouro Selic: mecânica do pós-fixado e uso para reserva de emergência',
+        'Tesouro Prefixado: quando travar uma taxa faz sentido (e os riscos)',
+        'Tesouro IPCA+: proteção de poder de compra para médio e longo prazo',
+        'Diferença entre títulos principais e títulos com juros semestrais',
+      ],
+    },
+    {
+      id: 'titulos-bancarios',
+      phaseId: 'fase-3',
+      order: 10,
+      title: 'Títulos bancários: CDB, RDB, LCI e LCA',
+      shortTitle: 'CDB, RDB, LCI e LCA',
+      subtitle:
+        'Compare títulos emitidos por bancos, entenda a isenção de IR das letras de crédito e aprenda a escolher sem cair em taxas enganosas.',
+      readingTimeMinutes: 11,
+      iconName: 'Building2',
+      stage: 2,
+      branchLabel: 'Emissão Bancária',
+      keyTerms: ['cdb', 'lci-lca', 'cdi', 'fgc', 'tabela-regressiva-ir'],
+      plannedTopics: [
+        'CDB e RDB: diferenças práticas de liquidez, transferência e resgate antecipado',
+        'LCI e LCA: por que são isentas de IR e regras de carência mínima',
+        'Como comparar um CDB tributado com uma LCI/LCA isenta pelo prazo',
+        'Avaliando a saúde financeira do banco emissor (índice de Basileia e lucros)',
+      ],
+    },
+    {
+      id: 'credito-privado',
+      phaseId: 'fase-3',
+      order: 11,
+      title: 'Crédito privado: Debêntures, CRI e CRA',
+      shortTitle: 'Debêntures, CRI e CRA',
+      subtitle:
+        'Emprestar dinheiro para empresas pode pagar mais, mas exige entender a ausência do FGC, rating de crédito e debêntures incentivadas.',
+      readingTimeMinutes: 11,
+      iconName: 'FileText',
+      stage: 2,
+      branchLabel: 'Emissão Corporativa',
+      keyTerms: ['risco-credito', 'ipca', 'cdi', 'fgc'],
+      plannedTopics: [
+        'O que são debêntures comuns vs. debêntures incentivadas (isentas de IR)',
+        'CRI e CRA: securitização imobiliária e do agronegócio na prática',
+        'Por que crédito privado não tem FGC e como analisar risco de calote',
+        'Prêmio de risco: quando a taxa extra compensa (e quando é armadilha)',
+      ],
+    },
+    {
+      id: 'fgc-marcacao-mercado',
+      phaseId: 'fase-3',
+      order: 12,
+      title: 'Garantia do FGC e Marcação a Mercado',
+      shortTitle: 'FGC e Marcação a Mercado',
+      subtitle:
+        'Regras reais, prazos e tetos do FGC — e por que um título de "renda fixa" pode mostrar prejuízo temporário na tela da corretora.',
+      readingTimeMinutes: 13,
+      iconName: 'ShieldAlert',
+      stage: 2,
+      branchLabel: 'Riscos e Proteções',
+      keyTerms: ['fgc', 'marcacao-mercado', 'tesouro-direto', 'risco-credito'],
+      plannedTopics: [
+        'Teto de R$ 250 mil por CPF/instituição e teto global de R$ 1 milhão a cada 4 anos',
+        'O que o FGC cobre e o que fica de fora (juros acumulados contam no limite!)',
+        'Como funciona a marcação a mercado na renda fixa prefixada e IPCA+',
+        'Relação inversa entre juros de mercado e preço do título (com exemplo em R$)',
+      ],
+    },
+  ],
+};
