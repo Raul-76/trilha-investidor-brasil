@@ -258,3 +258,40 @@ export function compareCdbVsLci(params: {
 function round2(n: number): number {
   return Math.round(n * 100) / 100;
 }
+
+export interface LossAsymmetryResult {
+  lossPct: number;
+  remainingCapital: number;
+  lostAmount: number;
+  requiredGainPct: number;
+  yearsToRecover: number;
+}
+
+/**
+ * Calcula a assimetria matemática das perdas (O Investidor Inteligente, Cap. 20):
+ * perder L% exige uma alta de L / (1 - L) apenas para empatar o capital inicial.
+ */
+export function calculateLossAsymmetry(params: {
+  initialCapital: number;
+  lossPct: number;
+  recoveryAnnualRatePct: number;
+}): LossAsymmetryResult {
+  const initialCapital = Math.max(100, params.initialCapital);
+  const lossPct = Math.min(95, Math.max(1, params.lossPct));
+  const rateDec = Math.max(0.005, params.recoveryAnnualRatePct / 100);
+
+  const lossDec = lossPct / 100;
+  const remainingFactor = 1 - lossDec;
+  const remainingCapital = initialCapital * remainingFactor;
+  const lostAmount = initialCapital - remainingCapital;
+  const requiredGainPct = (1 / remainingFactor - 1) * 100;
+  const yearsToRecover = Math.log(1 / remainingFactor) / Math.log(1 + rateDec);
+
+  return {
+    lossPct,
+    remainingCapital: round2(remainingCapital),
+    lostAmount: round2(lostAmount),
+    requiredGainPct,
+    yearsToRecover,
+  };
+}

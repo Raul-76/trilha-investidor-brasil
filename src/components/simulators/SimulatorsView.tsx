@@ -1,7 +1,15 @@
-import { ArrowLeft, ArrowLeftRight, Calculator, Scale, TrendingUp } from 'lucide-react';
+import {
+  ArrowLeft,
+  ArrowLeftRight,
+  Calculator,
+  Scale,
+  TrendingDown,
+  TrendingUp,
+} from 'lucide-react';
 import { AppView, SimulatorPreset, SimulatorTab } from '../../types/curriculum';
 import { CdbVsLciSimulator } from './CdbVsLciSimulator';
 import { CompoundSimulator } from './CompoundSimulator';
+import { LossAsymmetryCard } from './LossAsymmetryCard';
 import { RateConverterSimulator } from './RateConverterSimulator';
 
 interface SimulatorsViewProps {
@@ -39,6 +47,13 @@ const TABS: {
     shortLabel: 'CDB vs. LCI/LCA',
     description: 'Comparação líquida com tabela regressiva de IR e IOF',
     Icon: Scale,
+  },
+  {
+    id: 'loss-asymmetry',
+    label: 'Assimetria das Perdas',
+    shortLabel: 'Assimetria',
+    description: 'Quanto é preciso subir (e quantos anos leva) para recuperar uma queda',
+    Icon: TrendingDown,
   },
 ];
 
@@ -101,6 +116,7 @@ export function SimulatorsView({
       {activeTab === 'compound' && <CompoundSimulator preset={preset} isDark={isDark} />}
       {activeTab === 'rates' && <RateConverterSimulator preset={preset} />}
       {activeTab === 'cdb-lci' && <CdbVsLciSimulator preset={preset} isDark={isDark} />}
+      {activeTab === 'loss-asymmetry' && <LossAsymmetryCard />}
     </div>
   );
 }

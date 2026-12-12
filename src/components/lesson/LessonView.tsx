@@ -19,6 +19,8 @@ import { NotionCallout } from '../ui/NotionCallout';
 import { NotionToggle } from '../ui/NotionToggle';
 import { RichText } from '../ui/RichText';
 import { TopicIcon } from '../ui/TopicIcon';
+import { LossAsymmetryCard } from '../simulators/LossAsymmetryCard';
+import { InvestorContract } from './InvestorContract';
 import { LessonQuiz } from './LessonQuiz';
 
 interface LessonViewProps {
@@ -485,7 +487,9 @@ export function LessonView({
                       {topic.content.numericalExample.extraToggle.bullets.map((b, i) => (
                         <li key={i} className="flex items-start gap-2">
                           <span className="text-[#9B9A97]">•</span>
-                          <span>{b}</span>
+                          <span>
+                            <RichText text={b} onOpenGlossary={openGlossaryTerm} />
+                          </span>
                         </li>
                       ))}
                     </ul>
@@ -494,6 +498,9 @@ export function LessonView({
               )}
             </div>
           </section>
+
+          {/* Embedded Contextual Interactive Widget: Loss Asymmetry (Lesson 3) */}
+          {topic.id === 'juros-simples-compostos' && <LossAsymmetryCard compact />}
 
           {/* Contextual Simulator Links */}
           {topic.content.simulatorLinks && topic.content.simulatorLinks.length > 0 && (
@@ -547,13 +554,14 @@ export function LessonView({
                       {idx + 1}. {pitfall.title}
                     </h4>
                     <p className="text-[13.5px] leading-relaxed text-[#574936] dark:text-[#D5C9B4]">
-                      <strong className="font-semibold">O erro:</strong> {pitfall.mistake}
+                      <strong className="font-semibold">O erro:</strong>{' '}
+                      <RichText text={pitfall.mistake} onOpenGlossary={openGlossaryTerm} />
                     </p>
                     <p className="text-[13.5px] leading-relaxed text-[#37352F] dark:text-[#E2DFD9]">
                       <strong className="font-semibold text-[#2B7344] dark:text-[#6EC58B]">
                         Como evitar:
                       </strong>{' '}
-                      {pitfall.howToAvoid}
+                      <RichText text={pitfall.howToAvoid} onOpenGlossary={openGlossaryTerm} />
                     </p>
                   </div>
                 ))}
@@ -572,6 +580,9 @@ export function LessonView({
             isLessonCompleted={status === 'completed'}
           />
 
+          {/* Interactive Investor Contract (Lesson 8 — Cap. 8 Jason Zweig) */}
+          {topic.id === 'perfil-objetivos' && <InvestorContract />}
+
           {/* Key Takeaways */}
           <section className="rounded-xl border border-[#EAEAE6] dark:border-[#2E2E2E] bg-white dark:bg-[#202020] p-5">
             <h3 className="text-sm font-bold text-[#2E2C27] dark:text-[#F1F1EF] flex items-center gap-2 mb-3">
@@ -582,7 +593,9 @@ export function LessonView({
               {topic.content.keyTakeaways.map((point, idx) => (
                 <li key={idx} className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-[#2B7344] dark:text-[#6EC58B] mt-0.5 shrink-0" />
-                  <span>{point}</span>
+                  <span>
+                    <RichText text={point} onOpenGlossary={openGlossaryTerm} />
+                  </span>
                 </li>
               ))}
             </ul>

@@ -55,6 +55,15 @@ const SIMULATOR_ITEMS: SearchItem[] = [
     searchable: 'comparador cdb lci lca ir regressivo iof isento cdi equivalencia',
     action: { type: 'simulators', tab: 'cdb-lci' as SimulatorTab },
   },
+  {
+    id: 'sim-loss-asymmetry',
+    kind: 'simulator',
+    title: 'Simulador de Assimetria das Perdas',
+    subtitle: 'Veja quanto precisa subir e quantos anos leva para recuperar uma queda',
+    badge: 'Simulador',
+    searchable: 'assimetria perdas queda prejuizo recuperacao graham margem seguranca',
+    action: { type: 'simulators', tab: 'loss-asymmetry' as SimulatorTab },
+  },
 ];
 
 function normalize(text: string): string {

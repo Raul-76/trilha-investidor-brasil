@@ -18,11 +18,11 @@ export const fase1: Phase = {
       shortTitle: 'Organização e Reserva',
       subtitle:
         'Antes de buscar o melhor investimento, você precisa arrumar a casa: eliminar dívidas destrutivas, criar sobra mensal consistente e montar seu colchão de segurança.',
-      readingTimeMinutes: 11,
+      readingTimeMinutes: 12,
       iconName: 'ShieldCheck',
       stage: 1,
       branchLabel: 'Fundação',
-      keyTerms: ['reserva-emergencia', 'liquidez-diaria', 'tesouro-direto', 'cdb', 'cdi', 'fgc'],
+      keyTerms: ['reserva-emergencia', 'margem-seguranca', 'liquidez-diaria', 'tesouro-direto', 'cdb', 'cdi', 'fgc'],
       content: {
         lead: 'Investir sem organização financeira e sem reserva de emergência é como tentar construir um prédio sobre areia molhada: no primeiro imprevisto da vida real, você é obrigado a resgatar no pior momento ou cair em juros bancários que destroem anos de esforço.',
         learningGoals: [
@@ -38,6 +38,7 @@ export const fase1: Phase = {
             paragraphs: [
               'Muitos iniciantes abrem conta na corretora buscando um investimento que renda 12% ou 15% ao ano, enquanto carregam dívidas no rotativo do cartão de crédito (que frequentemente ultrapassam 300% a 400% ao ano no Brasil) ou no cheque especial (acima de 130% ao ano). Essa conta nunca fecha: nenhum investimento seguro do planeta vence os juros do crédito bancário caro.',
               'Portanto, o **primeiro passo financeiro real** não é escolher um CDB ou uma ação — é fazer um raio-X honesto dos últimos 3 meses do seu extrato bancário e da fatura do cartão. Sem medir para onde o dinheiro vai, qualquer tentativa de economizar vira força de vontade passageira.',
+              'Há também uma lição histórica duríssima que moldou a vida de **Benjamin Graham** (*O Investidor Inteligente*): ainda adolescente, ele viu sua família perder praticamente tudo na crise de 1907 porque sua mãe investiu ações usando dinheiro emprestado ("na margem"). A regra permanece intacta mais de um século depois: **jamais invista usando crédito, empréstimo ou dinheiro que comprometa suas contas básicas**.',
             ],
             bullets: [
               {
@@ -65,9 +66,17 @@ export const fase1: Phase = {
             id: 'dimensionando-reserva',
             heading: '2. Como dimensionar sua reserva de emergência',
             paragraphs: [
-              'A {{reserva-emergencia}} existe para uma única missão: absorver choques financeiros reais (demissão, queda de faturamento, problema de saúde, conserto urgente de carro ou casa) sem que você precise se endividar nem vender investimentos de longo prazo com prejuízo.',
+              'A {{reserva-emergencia}} existe para uma única missão: absorver choques financeiros reais (demissão, queda de faturamento, problema de saúde, conserto urgente de carro ou casa) sem que você precise se endividar nem vender investimentos de longo prazo com prejuízo. Como resume Jason Zweig nos comentários de *O Investidor Inteligente*: **"independentemente da sua idade, você pode precisar do dinheiro não daqui a 40 anos, mas daqui a 40 minutos."**',
               'Um detalhe técnico muito importante: **a reserva é calculada sobre o seu custo mensal essencial, e não sobre o seu salário bruto**. Se você ganha R$ 6.000, mas consegue manter sua vida funcionando com R$ 3.800 em um cenário de aperto, a base de cálculo é R$ 3.800.',
             ],
+            callout: {
+              variant: 'info',
+              title: 'A Margem de Segurança aplicada ao seu orçamento (Analogia da Ponte)',
+              content: [
+                'Warren Buffett resumiu o conceito central de Benjamin Graham — a {{margem-seguranca}} — com uma imagem inesquecível: *"Se você constrói uma ponte para aguentar 15 toneladas, mas só deixa passar caminhões de 5 toneladas, ela nunca desaba."*',
+                'Na organização financeira, essa ponte é a sua reserva: não dimensione o colchão no limite apertado da sorte. Se você está em dúvida entre guardar 4 ou 6 meses de gastos essenciais, escolha 6 — essa folga é o que impede que um imprevisto duplo derrube todo o seu plano de investimentos.',
+              ],
+            },
             table: {
               headers: ['Perfil Profissional', 'Tamanho Recomendado', 'Motivo Prático'],
               rows: [
@@ -193,6 +202,13 @@ export const fase1: Phase = {
             howToAvoid:
               'Faça o teste das 3 perguntas: é inesperado? É necessário? É urgente? Se alguma resposta for "não", deve sair de uma meta separada de consumo, nunca da reserva.',
           },
+          {
+            title: 'Investir com dinheiro emprestado ou alavancado',
+            mistake:
+              'Pegar empréstimo bancário, parcelar fatura ou usar "margem" na corretora acreditando que o retorno do investimento pagará os juros da dívida.',
+            howToAvoid:
+              'Como a própria história da família de Benjamin Graham ensinou em 1907, dívida + volatilidade é receita de ruína. Invista apenas capital próprio que excede seu custo essencial.',
+          },
         ],
         simulatorLinks: [
           {
@@ -253,8 +269,8 @@ export const fase1: Phase = {
           },
         ],
         keyTakeaways: [
-          'Organize o orçamento e elimine dívidas caras antes de buscar rentabilidade.',
-          'Calcule a reserva pelos seus gastos essenciais (3 a 12 meses conforme sua estabilidade).',
+          'Organize o orçamento, elimine dívidas caras e nunca invista dinheiro emprestado.',
+          'Calcule a reserva pelos seus gastos essenciais com {{margem-seguranca}} (3 a 12 meses conforme sua estabilidade): você pode precisar do dinheiro em 40 minutos, não em 40 anos.',
           'Na reserva, liquidez diária e segurança valem muito mais do que 0,5% extra de juros.',
           'Automatize o hábito de investir logo que receber — o dinheiro que "sobra" raramente existe.',
         ],
@@ -268,11 +284,11 @@ export const fase1: Phase = {
       shortTitle: 'Inflação e Poder de Compra',
       subtitle:
         'Entenda o "imposto invisível" que corrói dinheiro parado na conta ou na poupança e descubra por que preservar o poder de compra é o primeiro alvo de todo investidor.',
-      readingTimeMinutes: 10,
+      readingTimeMinutes: 12,
       iconName: 'Flame',
       stage: 1,
       branchLabel: 'Fundação',
-      keyTerms: ['inflacao', 'ipca', 'rentabilidade-nominal', 'rentabilidade-real', 'juros-compostos'],
+      keyTerms: ['inflacao', 'ilusao-monetaria', 'ipca', 'rentabilidade-nominal', 'rentabilidade-real', 'juros-compostos'],
       content: {
         lead: 'Deixar dinheiro parado na conta corrente parece seguro porque o número na tela nunca diminui. Mas existe uma força silenciosa reduzindo quanto cada nota de R$ 100 consegue comprar no supermercado, no aluguel e na farmácia: a inflação.',
         learningGoals: [
@@ -288,6 +304,7 @@ export const fase1: Phase = {
             paragraphs: [
               '{{inflacao}} não é o preço de um único produto subindo por causa da entressafra — como o tomate ficar caro em um mês de chuva forte. Inflação é o **aumento contínuo e generalizado dos preços** de bens e serviços em toda a economia. Em outras palavras, não são apenas as coisas que ficam mais caras: é a sua moeda que perde valor de compra.',
               'Quem vive no Brasil sente isso na pele ao lembrar o que R$ 100 compravam no mercado dez anos atrás comparado a hoje. A nota continua sendo verde-azulada e estampando o número 100, mas o carrinho sai bem mais vazio. Esse fenômeno é chamado de **erosão do poder de compra**.',
+              'Nosso cérebro, porém, é facilmente enganado por um viés psicológico chamado **{{ilusao-monetaria}}** (destacado por Jason Zweig em *O Investidor Inteligente* com base nas pesquisas de Shafir, Diamond e Tversky): quase todo mundo se sente mais feliz recebendo um rendimento de **+10%** num ano em que a inflação foi **11%** (perdendo poder de compra!) do que recebendo **+2%** num ano com inflação zero (ganhando poder de compra!). O motivo é simples: **a taxa nominal vai para a vitrine do banco; a inflação corrói às escondidas.**',
             ],
             callout: {
               variant: 'info',
@@ -333,9 +350,19 @@ export const fase1: Phase = {
               },
               {
                 title: 'Longo prazo (crescimento patrimonial)',
-                text: 'Empresas sólidas (ações) e imóveis bem localizados (FIIs) tendem a repassar a inflação em seus preços e aluguéis ao longo dos anos, protegendo e ampliando o poder de compra.',
+                text: 'Empresas sólidas (ações) e imóveis bem localizados (FIIs) tendem a repassar a inflação em seus preços e aluguéis ao longo dos anos, protegendo e ampliando o poder de compra — ainda que não funcionem como escudo instantâneo no curto prazo.',
               },
             ],
+            toggle: {
+              title: 'Dois mitos clássicos sobre proteção contra inflação (Graham & Zweig)',
+              content: [
+                'No Capítulo 2 de *O Investidor Inteligente*, Benjamin Graham e Jason Zweig desmontam duas crenças muito populares que costumam decepcionar iniciantes:',
+              ],
+              bullets: [
+                '**Mito 1 — "Ações sempre protegem contra qualquer inflação":** Zweig chama as ações de *"hedge pela metade"*. No levantamento histórico citado no livro, elas venceram a inflação em cerca de **78% dos períodos de 5 anos** — excelente no longo prazo —, **mas sofrem quando a inflação dispara acima de ~6% ao ano**, pois as empresas demoram para repassar custos e a alta dos juros pressiona suas cotações.',
+                '**Mito 2 — "Ouro é a melhor blindagem contra a alta de preços":** Graham lembra que o ouro físico **não paga juros nem dividendos** e ainda carrega custos de guarda e spread na compra/venda. Como pilares mais confiáveis de defesa real, Zweig destaca os **títulos públicos indexados à inflação** (TIPS nos EUA — o equivalente direto do nosso **Tesouro IPCA+**) e os **fundos imobiliários (REITs / FIIs)**.',
+              ],
+            },
           },
         ],
         analogy: {
@@ -405,6 +432,13 @@ export const fase1: Phase = {
             howToAvoid:
               'Sempre faça projeções de longo prazo usando a taxa real (acima da inflação), assim o valor final já aparece expresso em poder de compra de hoje.',
           },
+          {
+            title: 'Cair na Ilusão Monetária olhando só o extrato nominal',
+            mistake:
+              'Comemorar um ano de "+9% na carteira" sem checar se o IPCA do mesmo ano foi de 10%, ou achar que comprar ouro/ações protege instantaneamente de qualquer surto inflacionário.',
+            howToAvoid:
+              'Compare sempre seu retorno líquido com o {{ipca}} do mesmo período e use títulos indexados (como o Tesouro IPCA+) como defesa direta de poder de compra para metas de médio e longo prazo.',
+          },
         ],
         simulatorLinks: [
           {
@@ -431,7 +465,7 @@ export const fase1: Phase = {
             ],
             correctIndex: 2,
             explanation:
-              'Quando o rendimento líquido (6%) fica abaixo da inflação (8%), ocorre rentabilidade real negativa (~ -1,85%). O número no extrato subiu, mas compra menos bens e serviços do que um ano antes.',
+              'Quando o rendimento líquido (6%) fica abaixo da inflação (8%), ocorre rentabilidade real negativa (~ -1,85%). Comemorar o saldo nominal maior é exatamente o que a economia comportamental chama de Ilusão Monetária.',
           },
           {
             id: 'q1-inflacao-2',
@@ -464,9 +498,9 @@ export const fase1: Phase = {
         ],
         keyTakeaways: [
           'Dinheiro parado não "preserva valor" — ele encolhe silenciosamente todo ano.',
+          'Fuja da {{ilusao-monetaria}}: a taxa nominal vai para a vitrine, mas só o ganho real acima do IPCA aumenta sua riqueza.',
           'A inflação é exponencial: pequenas taxas anuais produzem grandes perdas em 10 ou 20 anos.',
-          'O IPCA é a régua oficial do Brasil, mas acompanhe também sua inflação pessoal.',
-          'O objetivo mínimo de qualquer investimento é superar a inflação com folga (ganho real positivo).',
+          'Títulos indexados como o Tesouro IPCA+ e ativos produtivos no longo prazo formam a defesa mais sólida contra a erosão do poder de compra.',
         ],
       },
     },
@@ -478,11 +512,11 @@ export const fase1: Phase = {
       shortTitle: 'Juros Simples vs. Compostos',
       subtitle:
         'Domine a mecânica dos "juros sobre juros", descubra por que o tempo pesa mais que a sorte e entenda por que a curva exponencial parece lenta no começo e explosiva no final.',
-      readingTimeMinutes: 12,
+      readingTimeMinutes: 14,
       iconName: 'TrendingUp',
       stage: 1,
       branchLabel: 'Matemática',
-      keyTerms: ['juros-compostos', 'taxa-equivalente'],
+      keyTerms: ['juros-compostos', 'custo-medio', 'margem-seguranca', 'taxa-equivalente'],
       content: {
         lead: 'Poucos conceitos financeiros transformam tanto o futuro de uma pessoa quanto entender a diferença entre crescimento linear (juros simples) e crescimento exponencial (juros compostos). Nos investimentos de verdade, os juros compostos são o motor principal — mas exigem paciência para engrenar.',
         learningGoals: [
@@ -540,6 +574,43 @@ export const fase1: Phase = {
                 'A 10% ao ano: 72 ÷ 10 ≈ 7,2 anos para dobrar (o valor exato é 7,27 anos!).',
                 'A 12% ao ano: 72 ÷ 12 ≈ 6 anos para dobrar.',
                 'Funciona contra você também: uma dívida a 12% ao mês dobra de tamanho em apenas 72 ÷ 12 = 6 meses!',
+              ],
+            },
+          },
+          {
+            id: 'assimetria-perdas-custo-medio',
+            heading: '3. O inimigo oculto dos compostos: Assimetria das Perdas e Aportes Periódicos',
+            paragraphs: [
+              'Nos juros compostos, evitar grandes tombos é ainda mais importante do que acertar grandes tacadas. O motivo é a **matemática assimétrica das perdas**, destacada no Capítulo 20 de *O Investidor Inteligente*: se você aplica R$ 10.000 e sofre uma queda de **50%**, sobram R$ 5.000. Para voltar aos mesmos R$ 10.000, você não precisa subir 50% — precisa subir **+100%**! Se cair **95%** numa bolha especulativa, precisa de uma alta quase impossível de **+1.900%** apenas para voltar ao zero a zero.',
+              'Jason Zweig ilustra esse choque com um cálculo revelador (Figura 20-1 do livro), que traduzimos para Reais: imagine dois investidores começando com R$ 10.000. O **Investidor A** mantém uma estratégia disciplinada rendendo modestos **5% ao ano** constantes. O **Investidor B** tenta um atalho arriscado, perde **50% no 1º ano** (caindo para R$ 5.000) e, a partir do 2º ano, passa a ganhar o **DOBRO** da taxa do colega (**10% ao ano**). Mesmo rendendo o dobro todo santo ano, o Investidor B leva **mais de 16 anos** apenas para empatar (no 16º ano ainda está atrás: R$ 20.886,24 vs. R$ 21.828,75; só ultrapassa no 17º ano, com R$ 22.974,86 vs. R$ 22.920,18!).',
+            ],
+            table: {
+              headers: ['Queda no Capital', 'De R$ 10.000 sobra', 'Alta necessária só para empatar', 'Anos a 10% a.a. para voltar ao zero'],
+              rows: [
+                ['−10%', 'R$ 9.000,00', '+11,1%', '1,1 ano'],
+                ['−25%', 'R$ 7.500,00', '+33,3%', '3,0 anos'],
+                ['−50%', 'R$ 5.000,00', '+100,0%', '7,3 anos'],
+                ['−75%', 'R$ 2.500,00', '+300,0%', '14,5 anos'],
+                ['−90%', 'R$ 1.000,00', '+900,0%', '24,2 anos'],
+                ['−95%', 'R$ 500,00', '+1.900,0%', '31,4 anos'],
+              ],
+              caption: 'Quanto maior o tombo inicial, mais brutal é o esforço exponencial apenas para voltar ao ponto de partida.',
+            },
+            bullets: [
+              {
+                title: 'Aportes periódicos no piloto automático ({{custo-medio}})',
+                text: 'No Capítulo 5, Graham e Zweig mostram o poder de investir uma quantia fixa todo mês sem tentar adivinhar o melhor momento. Durante a pior década da história da bolsa americana (1929–1939), quem colocou US$ 12.000 de uma só vez no topo terminou com apenas US$ 7.223; quem aportou US$ 100 por mês sem falhar durante a crise encerrou a década com **US$ 15.571** — comprando mais cotas enquanto os preços estavam baixos.',
+              },
+              {
+                title: 'O multiplicador silencioso: reinvestir cada rendimento',
+                text: 'O estudo secular de Dimson, Marsh e Staunton citado no Capítulo 5 revela que US$ 1 investido em ações por um século virou US$ 198 se o investidor gastasse os dividendos — mas explodiu para **US$ 16.797** (85 vezes mais!) quando cada provento foi reinvestido para alimentar os {{juros-compostos}}.',
+              },
+            ],
+            callout: {
+              variant: 'warning',
+              title: 'Regra de ouro da bola de neve',
+              content: [
+                'Proteger o capital com {{margem-seguranca}} não é "medo de ganhar dinheiro" — é matemática pura. Uma única perda catastrófica rouba décadas de juros compostos. Experimente na prática no simulador interativo **Assimetria das Perdas** logo abaixo nesta aula.',
               ],
             },
           },
@@ -622,6 +693,13 @@ export const fase1: Phase = {
             howToAvoid:
               'Os juros compostos não têm lado: trabalham para quem investe e destroem quem se endivida. Sempre cheque o CET (Custo Efetivo Total) antes de financiar qualquer coisa.',
           },
+          {
+            title: 'Arriscar grandes perdas tentando acelerar a bola de neve',
+            mistake:
+              'Colocar dinheiro relevante em apostas especulativas ou ativos da moda buscando "dobrar rápido", sofrendo uma queda de 50% a 80%.',
+            howToAvoid:
+              'Lembre-se da Assimetria das Perdas: cair 50% exige subir 100% só para empatar. Constância com {{custo-medio}} e proteção contra tombos graves vence a pressa no longo prazo.',
+          },
         ],
         simulatorLinks: [
           {
@@ -678,9 +756,9 @@ export const fase1: Phase = {
         ],
         keyTakeaways: [
           'Nos juros compostos, o tempo é o expoente — pequenas diferenças de prazo geram diferenças enormes em reais.',
-          'Começar cedo e reinvestir os rendimentos sem interromper o ciclo vale mais do que buscar taxas mirabolantes.',
+          'Evite grandes tombos: pela Assimetria das Perdas, cair 50% exige subir 100% (e pode custar mais de uma década de atraso).',
+          'Aportes mensais consistentes ({{custo-medio}}) e reinvestimento dos rendimentos alimentam a bola de neve sem depender de sorte.',
           'A Regra dos 72 (72 ÷ taxa anual) permite estimar rapidamente o tempo de duplicação do capital.',
-          'Nos primeiros anos, seu aporte manda; nos anos seguintes, os juros assumem o volante.',
         ],
       },
     },
@@ -692,11 +770,11 @@ export const fase1: Phase = {
       shortTitle: 'Taxas Equivalentes e Real',
       subtitle:
         'Pare de dividir taxas anuais por 12 e de subtrair a inflação de cabeça: aprenda as duas conversões matemáticas que evitam comparações ilusórias.',
-      readingTimeMinutes: 12,
+      readingTimeMinutes: 13,
       iconName: 'Calculator',
       stage: 1,
       branchLabel: 'Matemática',
-      keyTerms: ['taxa-equivalente', 'rentabilidade-nominal', 'rentabilidade-real', 'inflacao', 'tabela-regressiva-ir'],
+      keyTerms: ['taxa-equivalente', 'rentabilidade-nominal', 'rentabilidade-real', 'ilusao-monetaria', 'inflacao', 'tabela-regressiva-ir'],
       content: {
         lead: 'No dia a dia financeiro, um anúncio fala em "1% ao mês", outro promete "12% ao ano" e um terceiro anuncia "IPCA + 6%". Se você não souber colocar todas essas taxas na mesma régua — e descontar impostos e inflação do jeito certo — vai escolher investimentos piores achando que fez ótimo negócio.',
         learningGoals: [
@@ -740,6 +818,7 @@ export const fase1: Phase = {
             paragraphs: [
               'A **{{rentabilidade-nominal}}** é o percentual impresso no contrato ou exibido na tela da corretora — por exemplo, "12% ao ano". Ela não desconta a inflação e, muitas vezes, sequer desconta o Imposto de Renda.',
               'Já a **{{rentabilidade-real}}** revela o único número que realmente aumenta seu padrão de vida: quanto o seu **poder de compra** cresceu depois de vencer a alta dos preços. E atenção: assim como nas taxas equivalentes, subtrair diretamente (`12% − 5% = 7%`) é apenas uma aproximação grosseira que sempre **superestima** seu ganho real.',
+              'É exatamente aqui que a **{{ilusao-monetaria}}** (descrita por Jason Zweig no Cap. 2 de *O Investidor Inteligente*) pega a maioria das pessoas: um investimento que rende **+11% líquidos** num ano de **12% de inflação** gera perda real de **−0,89%** (cada R$ 10.000 perde R$ 89,29 de poder de compra), enquanto uma aplicação "modesta" de **+6% líquidos** com **4% de inflação** entrega **+1,92% de ganho real** (+R$ 192,31 reais no bolso)!',
               'O cálculo tecnicamente rigoroso usa a **Equação de Fisher**, dividindo o fator de ganho pelo fator da inflação:',
             ],
             callout: {
@@ -782,6 +861,14 @@ export const fase1: Phase = {
                 text: 'Divida pelo fator do IPCA do período. Agora você conhece o seu **ganho real líquido**.',
               },
             ],
+            callout: {
+              variant: 'tip',
+              title: 'Aritmética simples vs. fórmulas mirabolantes (Benjamin Graham)',
+              content: [
+                'No Apêndice 4 de *O Investidor Inteligente*, Benjamin Graham faz um alerta libertador para iniciantes: no mercado financeiro, matemática avançada demais costuma ser usada para dar aparência científica a palpites sobre o futuro.',
+                'Você não precisa de cálculos complexos nem planilhas de Wall Street para investir bem. Dominar essas **quatro contas simples e honestas** — taxa equivalente, custos, Imposto de Renda e Equação de Fisher — já coloca você à frente da imensa maioria dos investidores.',
+              ],
+            },
           },
         ],
         analogy: {
@@ -923,11 +1010,11 @@ export const fase1: Phase = {
       shortTitle: 'O Tripé dos Investimentos',
       subtitle:
         'A regra de ouro que explica todo ativo financeiro no mundo — e funciona como o melhor detector de golpes e escolhas incompatíveis com seus objetivos.',
-      readingTimeMinutes: 11,
+      readingTimeMinutes: 14,
       iconName: 'Triangle',
       stage: 1,
       branchLabel: 'Decisão',
-      keyTerms: ['liquidez-diaria', 'risco-credito', 'fgc', 'tesouro-direto', 'lci-lca', 'cdb'],
+      keyTerms: ['liquidez-diaria', 'risco-credito', 'margem-seguranca', 'especulacao', 'fgc', 'tesouro-direto', 'lci-lca', 'cdb'],
       content: {
         lead: 'Existe uma lei física não escrita no mercado financeiro que vale tanto para quem investe R$ 100 quanto para fundos bilionários: nenhum investimento legítimo entrega máxima liquidez, máxima segurança e máxima rentabilidade ao mesmo tempo. Entender esse equilíbrio evita 90% das frustrações de iniciantes.',
         learningGoals: [
@@ -1015,8 +1102,34 @@ export const fase1: Phase = {
             },
           },
           {
+            id: 'investimento-vs-especulacao',
+            heading: '3. Investimento vs. Especulação — e o verdadeiro sentido de Risco (Graham)',
+            paragraphs: [
+              'Na página de abertura de *O Investidor Inteligente*, Benjamin Graham estabelece a linha divisória mais importante das finanças: **"Uma operação de investimento é aquela que, após análise profunda, promete a segurança do principal e um retorno adequado. Operações que não atendem a esses requisitos são especulativas."**',
+              'Isso muda tudo para o iniciante: **{{especulacao}}** não se define por dar prejuízo — muitas apostas dão lucro por pura sorte! Como ilustra Jason Zweig no Capítulo 1, dirigir a **200 km/h numa estrada de 100 km/h** e chegar vivo ao destino não prova que o método "funciona": prova apenas que a sorte ainda não acabou. Se você compra um ativo sem entender de onde vem o retorno, sem proteger o principal e esperando ganhos irreais em semanas, está especulando.',
+            ],
+            bullets: [
+              {
+                title: 'Os dois tipos de risco (Graham, Cap. 4)',
+                text: 'Não confunda **volatilidade temporária** (o preço de uma boa ação ou título longo oscilar na tela enquanto você não precisa vender) com **risco permanente de perda** (levar calote de um emissor fraco, pagar caro demais por uma bolha ou ser forçado a vender na baixa por falta de liquidez/reserva).',
+              },
+              {
+                title: 'A falácia do "Investimento do Empresário" (Cap. 6)',
+                text: 'Graham alerta contra um erro frequentíssimo na renda fixa brasileira: aceitar um risco sério de perder o capital principal apenas para ganhar **+1% ou +2% extras ao ano** (por exemplo, sair de um título seguro para comprar crédito privado frágil sem FGC por poucos pontos extras de taxa). O ganho extra é minúsculo perto do estrago de um calote.',
+              },
+            ],
+            callout: {
+              variant: 'info',
+              title: 'Margem de Segurança e a Aposta de Pascal (Cap. 20)',
+              content: [
+                'Em decisões financeiras sob incerteza, o investidor inteligente pensa como na célebre **Aposta de Pascal** citada por Zweig: avalie primeiro as **consequências** de estar errado, e não apenas a chance otimista de acertar.',
+                'Se você errar tendo {{margem-seguranca}} (reserva sólida, prazos casados e emissores confiáveis), o erro vira um pequeno arranhão. Se errar sem margem de segurança buscando "o maior retorno possível", o erro pode custar anos de trabalho.',
+              ],
+            },
+          },
+          {
             id: 'montando-baldes',
-            heading: '3. Como usar o tripé a seu favor: a estratégia dos "baldes"',
+            heading: '4. Como usar o tripé a seu favor: a estratégia dos "baldes"',
             paragraphs: [
               'Você não precisa escolher um único ponto do tripé para todo o seu patrimônio. Investidores experientes dividem o dinheiro em "baldes" conforme o objetivo:',
               'O **balde da tranquilidade** (reserva e curto prazo) prioriza **Segurança + Liquidez**. O **balde das metas datadas** (troca de carro, entrada da casa em 2–4 anos) prioriza **Segurança + Rentabilidade**, aceitando travar a liquidez até a data certa. E o **balde da liberdade financeira** (aposentadoria em 10–30 anos) prioriza **Rentabilidade de longo prazo**, aceitando a oscilação no caminho porque você não vai precisar sacar esse dinheiro amanhã.',
@@ -1084,6 +1197,13 @@ export const fase1: Phase = {
             howToAvoid:
               'Se a taxa Selic está ao redor de ~10%–15% ao ano (~0,8%–1,2% ao mês), qualquer promessa de ganho mensal garantido muito acima disso viola o tripé — é golpe.',
           },
+          {
+            title: 'Arriscar o capital principal por apenas +1% ou +2% extras ao ano',
+            mistake:
+              'Emprestar dinheiro para um banco ou empresa financeiramente frágil (muitas vezes sem FGC) só porque a taxa anunciada é ligeiramente superior à de um título seguro.',
+            howToAvoid:
+              'Siga a regra de Benjamin Graham: jamais aceite risco relevante de perda permanente do principal em troca de um retorno adicional pequeno. Use sempre {{margem-seguranca}}.',
+          },
         ],
         simulatorLinks: [
           {
@@ -1145,10 +1265,10 @@ export const fase1: Phase = {
           },
         ],
         keyTakeaways: [
-          'Todo investimento equilibrado negocia entre Liquidez, Segurança e Rentabilidade.',
-          'É impossível maximizar os três pilares simultaneamente — desconfie de quem promete isso.',
-          'Use "baldes" diferentes: cada prazo de objetivo pede uma combinação própria do tripé.',
-          'Não pague caro por uma liquidez que você não precisa, mas nunca trave dinheiro de emergência.',
+          'Todo investimento equilibrado negocia entre Liquidez, Segurança e Rentabilidade — desconfie de quem promete maximizar os três ao mesmo tempo.',
+          'Investimento exige análise, proteção do principal e retorno adequado; fora disso é {{especulacao}} — mesmo que dê sorte uma vez.',
+          'Separe volatilidade temporária de perda permanente e jamais arrisque o principal por apenas +1% ou +2% extras ao ano.',
+          'Use "baldes" com {{margem-seguranca}}: cada prazo de objetivo pede uma combinação própria do tripé.',
         ],
       },
     },

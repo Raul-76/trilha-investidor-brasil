@@ -146,7 +146,7 @@ export function Sidebar({
           active={currentView.type === 'simulators'}
           icon={<Calculator className="w-4 h-4" />}
           label="Simuladores"
-          badge="3"
+          badge="4"
           onClick={() => handleNav({ type: 'simulators', tab: 'compound' })}
         />
         <SidebarNavButton

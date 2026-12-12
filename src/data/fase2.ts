@@ -18,7 +18,7 @@ export const fase2: Phase = {
       shortTitle: 'BC, CVM, B3 e Corretoras',
       subtitle:
         'Entenda a engrenagem institucional por trás de cada investimento no Brasil — e perca de vez o medo de "e se a corretora quebrar?".',
-      readingTimeMinutes: 12,
+      readingTimeMinutes: 14,
       iconName: 'Landmark',
       stage: 1,
       branchLabel: 'Instituições',
@@ -103,11 +103,24 @@ export const fase2: Phase = {
           },
           {
             id: 'conflito-interesses',
-            heading: '3. O ponto cego: cuidado com o conflito de interesses',
+            heading: '3. O ponto cego: Freguês vs. Cliente e o conflito de interesses',
             paragraphs: [
-              'Seja no banco tradicional (gerente de conta) ou na corretora (assessor de investimentos), faça sempre uma pergunta silenciosa: **"Como essa pessoa é remunerada pelo produto que está me oferecendo?"**.',
-              'Quando um profissional recebe comissão maior para vender um produto complexo, travado por 5 anos e cheio de taxas escondidas (como COEs ou fundos multimercado caros) do que para recomendar um simples Tesouro Selic ou ETF de taxa baixa, existe um incentivo estrutural contra o seu bolso. Aprender os fundamentos neste roadmap é a melhor vacina contra recomendações ruins.',
+              'Seja no banco tradicional (gerente de conta) ou na corretora (assessor de investimentos), faça sempre uma pergunta silenciosa: **"Como essa pessoa é remunerada pelo produto que está me oferecendo?"** No Capítulo 10 de *O Investidor Inteligente*, Benjamin Graham e Jason Zweig marcam uma diferença brutal entre ser tratado como **freguês** (alguém que gera comissão cada vez que compra, vende ou gira a carteira) e ser atendido como **cliente** (alguém cujo patrimônio é protegido acima de tudo).',
+              'Zweig resume essa engrenagem com uma provocação certeira: *"Por que as pessoas aplaudem no fechamento do pregão da bolsa todo santo dia — tenha o mercado subido ou despencado?"* Porque intermediários comissionados ganham com o **volume de transações**, não com a sua paciência. O célebre estudo de **Barber & Odean** (com 66 mil contas reais de investidores, citado no Capítulo 6) comprovou o estrago: quem mais girou a carteira ficou, em média, **6,4 pontos percentuais ao ano atrás do mercado**, enquanto os investidores mais pacientes retiveram quase todo o ganho!',
+              'Quando um profissional recebe comissão maior para vender um produto complexo, travado por 5 anos e cheio de taxas escondidas (como COEs ou fundos multimercado caros) do que para recomendar um simples Tesouro Selic ou ETF de taxa baixa, existe um incentivo estrutural contra o seu bolso. E cuidado também com "dicas quentes" fora do banco — como alertou Graham: **"muitos maus conselhos são fornecidos gratuitamente"** (por amigos, colegas ou grupos de internet).',
             ],
+            toggle: {
+              title: 'Checklist anti-conflito: perguntas diretas e frases de alerta vermelho (Cap. 10)',
+              content: [
+                'Antes de aceitar qualquer recomendação de gerente, assessor ou vendedor de investimentos no Brasil, use este roteiro inspirado no Capítulo 10 de *O Investidor Inteligente*:',
+              ],
+              bullets: [
+                '**Pergunta 1:** *"Você recebe comissão ou remuneração diferenciada para me recomendar este produto em vez de um Tesouro Direto ou ETF simples?"*',
+                '**Pergunta 2:** *"Quanto este produto vai me custar em Reais (R$) no primeiro ano, somando taxa de administração, spread e impostos?"*',
+                '**Pergunta 3:** *"Qual é o pior cenário realista e o que fazemos se esse ativo cair 20% ou 30%?"*',
+                '**Frases de ALERTA VERMELHO (fuja se ouvir):** *"É garantido"*, *"Oportunidade exclusiva só hoje"*, *"Você precisa decidir rápido antes que feche"*, *"Não foque nas taxas, olhe o desempenho passado"* ou *"Não tem risco de cair"*.',
+              ],
+            },
           },
         ],
         analogy: {
@@ -170,6 +183,13 @@ export const fase2: Phase = {
               'Mandar PIX para plataformas de "investimento alternativo" divulgadas em anúncios de redes sociais sem checar a regulação.',
             howToAvoid:
               'Antes de transferir 1 real, pesquise o CNPJ da instituição na consulta pública da CVM e do Banco Central. Se não constar, não invista.',
+          },
+          {
+            title: 'Girar a carteira o tempo todo ou seguir "dicas gratuitas"',
+            mistake:
+              'Trocar de investimento toda semana seguindo recomendações comissionadas ou dicas de conhecidos/redes sociais.',
+            howToAvoid:
+              'Lembre-se do estudo de Barber & Odean (quem mais gira perde até 6,4% a.a. para o mercado) e do aviso de Graham: *"muitos maus conselhos são fornecidos gratuitamente."* Use o checklist anti-conflito antes de comprar qualquer novidade.',
           },
         ],
         simulatorLinks: [
@@ -234,7 +254,7 @@ export const fase2: Phase = {
           'Banco Central controla juros/bancos; CVM fiscaliza o mercado de capitais; B3 negocia e registra seus ativos no seu CPF.',
           'Se a corretora quebrar, seus investimentos registrados na B3 continuam sendo seus (só não deixe dinheiro alto parado sem aplicar).',
           'Prateleiras abertas evitam que você aceite CDBs de 85% do CDI ou fundos caros por falta de opção.',
-          'Sempre pergunte como o vendedor/assessor ganha comissão antes de aceitar qualquer produto complexo.',
+          'Saiba distinguir "freguês" de "cliente": pergunte sempre como o assessor é remunerado, desconfie de frases de urgência e evite girar a carteira sem necessidade.',
         ],
       },
     },
@@ -246,11 +266,11 @@ export const fase2: Phase = {
       shortTitle: 'Selic, CDI, IPCA e IGP-M',
       subtitle:
         'Decifre as quatro siglas que aparecem em todo noticiário econômico e em cada página da corretora — saiba o que são, como se movem e onde mexem no seu bolso.',
-      readingTimeMinutes: 13,
+      readingTimeMinutes: 14,
       iconName: 'Activity',
       stage: 1,
       branchLabel: 'Termômetros',
-      keyTerms: ['selic', 'cdi', 'ipca', 'igpm', 'banco-central', 'lci-lca', 'cdb'],
+      keyTerms: ['selic', 'cdi', 'ipca', 'igpm', 'marcacao-mercado', 'banco-central', 'lci-lca', 'cdb'],
       content: {
         lead: 'Você abre o aplicativo da corretora e lê: "CDB 108% do CDI", "Tesouro Selic 2029", "Debênture IPCA + 6,5%" e recebe o boleto do aluguel reajustado pelo "IGP-M". Essas quatro siglas são os grandes termômetros da economia brasileira — entendê-las transforma sopa de letrinhas em clareza imediata.',
         learningGoals: [
@@ -270,10 +290,11 @@ export const fase2: Phase = {
             ],
             callout: {
               variant: 'tip',
-              title: 'Como a mudança da Selic mexe com seus investimentos',
+              title: 'A "Gangorra dos Juros" (Jason Zweig, Cap. 4) — como a Selic mexe com seus títulos',
               content: [
-                '• **Selic em alta:** Tesouro Selic, CDBs e LCIs pós-fixados passam a render mais todo mês. Por outro lado, empresas pagam mais juros nas suas dívidas e ações/FIIs tendem a sofrer pressão no curto prazo.',
-                '• **Selic em queda:** Títulos pós-fixados rendem menos a cada corte; em compensação, títulos prefixados/IPCA+ antigos tendem a se valorizar (marcação a mercado) e a bolsa/FIIs ganham atratividade.',
+                'Imagine uma gangorra de parque: de um lado estão as **taxas de juros do mercado**; do outro, o **preço de venda antecipada dos títulos longos** (Tesouro Prefixado e IPCA+).',
+                '• **Juros sobem → preço dos títulos longos CAI:** ninguém quer pagar cheio por um título antigo que rende menos que os novos ({{marcacao-mercado}}). Já títulos pós-fixados (Tesouro Selic / CDB 100% CDI) ficam "no eixo central da gangorra" — quase não balançam e passam a render mais todo mês!',
+                '• **Juros caem → preço dos títulos longos SOBE:** seus títulos prefixados/IPCA+ antigos passam a valer mais antes do vencimento (e a bolsa/FIIs costumam ganhar fôlego), enquanto os pós-fixados passam a render menos a cada corte.',
               ],
             },
           },
@@ -321,6 +342,7 @@ export const fase2: Phase = {
             heading: '3. Como funciona um título "IPCA + 6% ao ano" na matemática',
             paragraphs: [
               'Muita gente olha um título oferecendo **IPCA + 6,0% ao ano** num ano em que o IPCA foi 4,5% e faz uma soma direta: `4,5% + 6,0% = 10,50%`. Na realidade, a remuneração é **composta (multiplicada)**, e não somada:',
+              'E fica aqui um lembrete precioso de **Benjamin Graham** (Cap. 8 de *O Investidor Inteligente*): se prever ações já é difícil, **prever com precisão o rumo futuro da taxa de juros e da inflação é praticamente impossível** — até bancos centrais e economistas erram o alvo com frequência. Por isso, em vez de apostar 100% da carteira num palpite sobre a próxima reunião do Copom, combine indexadores (Selic/CDI para liquidez e curto prazo + IPCA para proteção de longo prazo).',
             ],
             callout: {
               variant: 'formula',
@@ -472,9 +494,9 @@ export const fase2: Phase = {
         ],
         keyTakeaways: [
           'Selic é a taxa básica definida pelo BC a cada 45 dias; o CDI anda colado ~0,10 p.p. abaixo dela.',
-          '"100% do CDI" significa acompanhar a taxa anual do CDI, não dobrar o capital.',
+          'Lembre-se da "Gangorra dos Juros": juros subindo derrubam o preço de títulos longos no curto prazo, enquanto Tesouro Selic e CDB CDI ficam firmes no eixo.',
           'IPCA mede a inflação oficial do consumidor; IGP-M tem 60% de atacado e oscila forte com o dólar.',
-          'Em títulos IPCA + taxa fixa, o rendimento é composto: (1 + IPCA) × (1 + taxa) − 1.',
+          'Em títulos IPCA + taxa fixa, o rendimento é composto: (1 + IPCA) × (1 + taxa) − 1 — e combinar indexadores protege você sem precisar adivinhar juros futuros.',
         ],
       },
     },
@@ -486,11 +508,11 @@ export const fase2: Phase = {
       shortTitle: 'Perfil e Objetivos',
       subtitle:
         'Descubra por que o prazo do objetivo manda mais do que o rótulo do questionário — e aprenda a dividir seus aportes entre metas de curto, médio e longo prazo.',
-      readingTimeMinutes: 11,
+      readingTimeMinutes: 15,
       iconName: 'Compass',
       stage: 1,
       branchLabel: 'Estratégia',
-      keyTerms: ['suitability', 'reserva-emergencia', 'liquidez-diaria', 'juros-compostos'],
+      keyTerms: ['suitability', 'investidor-defensivo', 'sr-mercado', 'margem-seguranca', 'reserva-emergencia', 'liquidez-diaria', 'juros-compostos'],
       content: {
         lead: 'Quando você abre conta em qualquer corretora no Brasil, aparece um questionário obrigatório chamado Suitability (Perfil de Investidor). O resultado diz se você é Conservador, Moderado ou Arrojado — mas o verdadeiro segredo para investir com paz não é se prender a um único rótulo, e sim casar cada real com o prazo do seu objetivo.',
         learningGoals: [
@@ -541,10 +563,53 @@ export const fase2: Phase = {
               ],
               caption: 'Os percentuais são ilustrativos — sua reserva de emergência SEMPRE fica em ativos conservadores, mesmo para investidores arrojados!',
             },
+            toggle: {
+              title: 'Por que a sua idade NÃO define sozinha seu perfil (Zweig, Cap. 4)',
+              content: [
+                'Você provavelmente já ouviu a fórmula simplista `"100 − sua idade = percentual em ações"` (ex: alguém de 25 anos deveria colocar 75% na bolsa). No Capítulo 4 de *O Investidor Inteligente*, Jason Zweig desmonta essa regra com dois contrastes claros:',
+              ],
+              bullets: [
+                '**Jovem de 25 anos juntando para dar entrada no imóvel em 2 anos:** apesar de ser jovem, o prazo é curtíssimo — colocar 75% desse dinheiro em ações seria temeridade, não estratégia.',
+                '**Aposentado de 70 anos com previdência sobrando e patrimônio para os netos:** apesar da idade avançada, o horizonte daquele dinheiro excedente pode ser de 20+ anos, permitindo uma parcela relevante em ativos de crescimento.',
+                '**Conclusão prática:** o que define o risco aceitável são as **circunstâncias de vida e a data de uso do dinheiro** — nunca um número isolado na certidão de nascimento.',
+              ],
+            },
+          },
+          {
+            id: 'defensivo-vs-empreendedor',
+            heading: '2. A virada de chave de Benjamin Graham: Investidor Defensivo vs. Empreendedor',
+            paragraphs: [
+              'Além do rótulo tradicional da CVM (*Conservador / Moderado / Arrojado*), Benjamin Graham propõe em *O Investidor Inteligente* uma divisão muito mais útil para o iniciante: ela não mede quanto risco você "acha que aguenta" nem quanto dinheiro tem, mas sim **quanto tempo e esforço analítico você está disposto a dedicar** ({{investidor-defensivo}}).',
+            ],
+            bullets: [
+              {
+                title: 'Investidor Defensivo (Passivo) — ideal para 90% das pessoas',
+                text: 'Quer evitar erros graves, proteger seu capital com {{margem-seguranca}}, gastar pouquíssimas horas por ano acompanhando o mercado e ainda assim colher resultados excelentes no longo prazo usando estruturas simples (Tesouro Direto, renda fixa sólida e ETFs/carteira amplamente diversificada).',
+              },
+              {
+                title: 'Investidor Empreendedor (Ativo) — exige trato profissional',
+                text: 'Está disposto a encarar investimentos quase como um segundo emprego: ler relatórios financeiros, estudar balanços e monitorar empresas continuamente. Graham é franco: não existe "meio-termo preguiçoso" — tentar escolher ações individuais sem tempo e método quase sempre entrega resultado *pior* que o do investidor defensivo.',
+              },
+            ],
+            toggle: {
+              title: 'Colchão psicológico (25%–75%) e as 6 perguntas de circunstâncias de vida (Cap. 4)',
+              content: [
+                'Para a carteira de longo prazo do investidor defensivo, Graham sugeriu uma regra clássica de equilíbrio: nunca manter menos de **25%** nem mais de **75%** em ações (e o complemento em renda fixa de alta qualidade). Manter sempre uma fatia de segurança impede decisões extremas no pânico — e manter uma fatia de crescimento impede que a inflação corroa o longo prazo.',
+                'Antes de definir o seu ponto dentro dessa faixa, responda honestamente às **6 perguntas de circunstâncias de vida** propostas por Jason Zweig:',
+              ],
+              bullets: [
+                '1. Você é solteiro ou casado? Se tem cônjuge, qual é a estabilidade da renda dele(a)?',
+                '2. Você tem filhos ou outros dependentes financeiros hoje ou nos próximos anos?',
+                '3. Sua profissão/empresa tem renda estável ou oscila forte em crises econômicas?',
+                '4. Seu patrimônio já conta com outra fonte segura (previdência, aluguel, negócio consolidado)?',
+                '5. Quanto tempo falta até você precisar sacar parte relevante desse dinheiro?',
+                '6. Quanto de queda temporária (em Reais, não só em %) faria você perder o sono?',
+              ],
+            },
           },
           {
             id: 'horizonte-de-tempo',
-            heading: '2. O prazo manda: Curto, Médio e Longo Prazo',
+            heading: '3. O prazo manda: Curto, Médio e Longo Prazo',
             paragraphs: [
               'O erro mais comum de quem descobre que é "Arrojado" no teste da corretora é achar que precisa colocar 100% do dinheiro na bolsa. E o erro oposto de quem sai "Conservador" é achar que nunca poderá ter um ETF ou FII sequer para a aposentadoria daqui a 25 anos.',
               'Na prática, **cada objetivo seu tem um perfil próprio**, ditado pelo horizonte de tempo:',
@@ -570,6 +635,36 @@ export const fase2: Phase = {
                 'Se você acorda de madrugada checando a cotação da bolsa ou fica nervoso a cada notícia no jornal, sua exposição a risco está acima do seu perfil real. Reduza o percentual de renda variável até o ponto em que você consiga dormir tranquilo — a melhor carteira não é a mais agressiva na teoria, mas aquela que você consegue **manter por 20 anos sem abandonar no meio de uma crise**.',
               ],
             },
+          },
+          {
+            id: 'psicologia-sr-mercado',
+            heading: '4. Temperamento vence QI: Sr. Mercado, Aversão à Perda e o que você controla',
+            paragraphs: [
+              'No prefácio de *O Investidor Inteligente*, Warren Buffett afirma que investir bem **não exige um QI de gênio, mas um temperamento estável**. A prova histórica favorita do livro é **Sir Isaac Newton** — um dos maiores gênios da humanidade. Em 1720, na Bolha dos Mares do Sul (Inglaterra), Newton vendeu suas ações cedo com um ótimo lucro de +100% (£7.000). Meses depois, ao ver amigos enriquecendo rapidamente enquanto a bolha continuava subindo, cedeu à euforia, voltou a comprar perto do topo e perdeu £20.000 — resumindo o episódio na frase célebre: *"Consigo calcular o movimento dos corpos celestes, mas não a loucura das pessoas."*',
+              'Para blindar sua mente contra essa montanha-russa, Graham criou a parábola do **{{sr-mercado}}** (Cap. 8): imagine que a bolsa é um sócio temperamental que bate à sua porta todos os dias gritando um preço diferente para comprar ou vender sua parte. Num dia está eufórico; no outro, em depressão profunda. A genialidade de Graham está na resposta: **você nunca é obrigado a negociar com ele!** Jason Zweig reforça com o "teste da casa": você ligaria para um corretor perguntando o preço da sua casa às 13h24 e de novo às 13h37 e sairia correndo para vendê-la porque um vizinho mal-humorado ofereceu metade do valor? A psicologia comportamental (Kahneman & Tversky) explica o perigo de checar cotações o tempo todo: a **aversão à perda** faz a dor de perder R$ 1.000 doer **mais de duas vezes mais** do que o prazer de ganhar R$ 1.000.',
+            ],
+            bullets: [
+              {
+                title: '1. Controle seus custos',
+                text: 'Taxas de administração, corretagem e spread saem diretamente do seu bolso todos os anos — escolha produtos enxutos.',
+              },
+              {
+                title: '2. Controle suas expectativas',
+                text: 'Espere retornos realistas e compostos no longo prazo, nunca promessas de enriquecimento rápido.',
+              },
+              {
+                title: '3. Controle seu risco e diversificação',
+                text: 'Respeite seus prazos (baldes), mantenha reserva de emergência e jamais concentre tudo em um único emissor ou setor.',
+              },
+              {
+                title: '4. Controle seus impostos',
+                text: 'Respeite a tabela regressiva de IR, evite giros desnecessários e use isenções com matemática na ponta do lápis.',
+              },
+              {
+                title: '5. Controle o mais decisivo: o seu comportamento',
+                text: 'Como resume Zweig no Cap. 8, você não controla o humor do mercado, mas controla 100% da sua disciplina de aportar e não vender em pânico. Ao final desta aula, você pode assinar o seu próprio **Contrato do Investidor**!',
+              },
+            ],
           },
         ],
         analogy: {
@@ -633,6 +728,13 @@ export const fase2: Phase = {
             howToAvoid:
               'Use carteiras públicas apenas para estudo didático; a sua alocação deve refletir sua renda, sua estabilidade e as suas datas.',
           },
+          {
+            title: 'Checar a cotação da carteira todo dia e reagir ao Sr. Mercado',
+            mistake:
+              'Abrir o aplicativo da corretora várias vezes ao dia, sofrer com a aversão à perda a cada oscilação normal e vender ativos de longo prazo no susto.',
+            howToAvoid:
+              'Trate o {{sr-mercado}} como servo, nunca como conselheiro. Acompanhe sua carteira com calma (ex: uma vez por mês, no dia do aporte) e foque nos 5 fatores que você realmente controla.',
+          },
         ],
         simulatorLinks: [
           {
@@ -693,10 +795,10 @@ export const fase2: Phase = {
           },
         ],
         keyTakeaways: [
-          'Seu perfil real combina tolerância emocional (estômago) e capacidade financeira (prazo e reserva).',
-          'Curto prazo (até 2 anos) é SEMPRE conservador, independentemente do resultado do questionário.',
-          'Médio prazo (2–5 anos) busca renda fixa com vencimento alinhado à data da meta.',
-          'Longo prazo (5+ anos) é o terreno ideal para os juros compostos e a diversificação em renda variável.',
+          'Seu perfil real combina tolerância emocional (estômago), capacidade financeira (prazo/reserva) e dedicação ({{investidor-defensivo}} vs. empreendedor).',
+          'Curto prazo (até 2 anos) é SEMPRE conservador — a data do objetivo manda muito mais do que a sua idade.',
+          'Temperamento vence QI: ignore o mau humor diário do {{sr-mercado}} e proteja-se contra a aversão à perda.',
+          'Controle o controlável: custos baixos, expectativas realistas, diversificação, impostos e disciplina comportamental.',
         ],
       },
     },

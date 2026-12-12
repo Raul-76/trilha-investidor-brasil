@@ -2,7 +2,7 @@ export type TopicStatus = 'not_started' | 'studying' | 'completed';
 
 export type PhaseAccent = 'blue' | 'emerald' | 'amber' | 'violet' | 'rose';
 
-export type SimulatorTab = 'compound' | 'rates' | 'cdb-lci';
+export type SimulatorTab = 'compound' | 'rates' | 'cdb-lci' | 'loss-asymmetry';
 
 export type CalloutVariant = 'analogy' | 'formula' | 'warning' | 'tip' | 'info';
 

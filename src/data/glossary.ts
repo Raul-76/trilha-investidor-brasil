@@ -106,6 +106,58 @@ export const GLOSSARY_TERMS: GlossaryTerm[] = [
     relatedTopicId: 'tripe-investimentos',
   },
   {
+    id: 'margem-seguranca',
+    term: 'Margem de Segurança',
+    aliases: ['margem de segurança', 'margin of safety', 'colchão de segurança'],
+    category: 'Base e Matemática',
+    shortDefinition:
+      'Folga deliberada de proteção contra erros de cálculo, imprevistos e cenários adversos — o princípio central de Benjamin Graham.',
+    fullDefinition:
+      'Cunhado por Benjamin Graham em O Investidor Inteligente, significa sempre deixar uma folga generosa entre o que você espera que dê certo e o que suporta se der errado. No orçamento pessoal, aparece ao dimensionar a reserva de emergência com sobra; nos investimentos, ao nunca pagar caro demais por um ativo nem assumir risco de perda permanente por poucos pontos extras de juro.',
+    example:
+      'Assim como um engenheiro projeta uma ponte para 15 toneladas onde só passam caminhões de 5 toneladas, manter 6 a 12 meses de despesas essenciais em reserva cria margem de segurança contra imprevistos.',
+    relatedTopicId: 'tripe-investimentos',
+  },
+  {
+    id: 'especulacao',
+    term: 'Especulação (vs. Investimento)',
+    aliases: ['especulação', 'especulador', 'investimento vs especulação'],
+    category: 'Base e Matemática',
+    shortDefinition:
+      'Apostar na variação rápida de preço sem análise fundamentada, sem proteção do principal ou buscando ganhos irreais.',
+    fullDefinition:
+      'Segundo Benjamin Graham, um investimento legítimo exige três pilares simultâneos: análise criteriosa dos fatos, proteção do capital principal e retorno adequado. Qualquer operação fora desses três critérios — como comprar ativos da moda esperando vendê-los mais caros na semana seguinte — é especulação. Mesmo que dê lucro por sorte uma vez, continua sendo aposta de alto risco.',
+    example:
+      'Comprar um ativo desconhecido só porque dobrou de preço no mês passado, sem entender seu risco nem ter margem de segurança, é especulação — não investimento.',
+    relatedTopicId: 'tripe-investimentos',
+  },
+  {
+    id: 'ilusao-monetaria',
+    term: 'Ilusão Monetária',
+    aliases: ['ilusão monetária', 'money illusion'],
+    category: 'Base e Matemática',
+    shortDefinition:
+      'Viés psicológico de avaliar o dinheiro pelo valor nominal (o número na tela), ignorando o impacto real da inflação.',
+    fullDefinition:
+      'Documentada pela economia comportamental (Shafir, Diamond & Tversky) e destacada por Jason Zweig em O Investidor Inteligente, a ilusão monetária faz o cérebro comemorar um ganho nominal de +10% num ano de inflação de 11% (perda real) mais do que um ganho de +2% com inflação zero (ganho real). É a armadilha que faz investidores olharem só a taxa "de vitrine" do banco.',
+    example:
+      'Ganhar 11% líquidos num ano em que o IPCA foi 12% aumenta o número no extrato, mas reduz em 0,89% o que você consegue comprar de verdade.',
+    relatedTopicId: 'inflacao-poder-compra',
+  },
+  {
+    id: 'custo-medio',
+    term: 'Aportes Periódicos / Custo Médio',
+    aliases: ['custo médio', 'dollar-cost averaging', 'DCA', 'aportes periódicos', 'aportes regulares'],
+    category: 'Base e Matemática',
+    shortDefinition:
+      'Estratégia de investir uma quantia fixa em intervalos regulares (ex: todo mês), eliminando a tentativa de adivinhar o momento perfeito.',
+    fullDefinition:
+      'Conhecida em inglês como Dollar-Cost Averaging e recomendada por Benjamin Graham para o investidor comum, consiste em aportar um valor constante todo mês independentemente das notícias. Em ativos que oscilam, essa disciplina faz você comprar mais cotas quando os preços caem e menos quando estão caros, reduzindo o impacto emocional das crises.',
+    example:
+      'Investir R$ 500 todo dia 5 no piloto automático, faça chuva ou faça sol, costuma superar a maioria dos investidores que tentam "esperar a hora certa".',
+    relatedTopicId: 'juros-simples-compostos',
+  },
+  {
     id: 'banco-central',
     term: 'Banco Central (BC)',
     aliases: ['Banco Central', 'Bacen', 'BC', 'Copom'],
@@ -220,6 +272,32 @@ export const GLOSSARY_TERMS: GlossaryTerm[] = [
       'Exigido pela CVM, o questionário de suitability (API — Análise de Perfil do Investidor) busca evitar que uma instituição ofereça produtos incompatíveis com a capacidade financeira e emocional do cliente.',
     example:
       'Um investidor pode ser conservador no objetivo "casamento em 1 ano" e arrojado no objetivo "aposentadoria em 25 anos".',
+    relatedTopicId: 'perfil-objetivos',
+  },
+  {
+    id: 'sr-mercado',
+    term: 'Sr. Mercado (Mr. Market)',
+    aliases: ['Sr. Mercado', 'Mr. Market', 'Senhor Mercado', 'volatilidade emocional'],
+    category: 'Mercado e Instituições',
+    shortDefinition:
+      'Parábola famosa de Benjamin Graham que retrata a bolsa de valores como um sócio temperamental oferecendo preços todo dia — cabe a você ignorá-lo ou aproveitá-lo.',
+    fullDefinition:
+      'No Capítulo 8 de O Investidor Inteligente, Graham imagina um sócio chamado Sr. Mercado que bate à sua porta todos os dias oferecendo comprar sua parte ou vender a dele por um preço diferente: às vezes eufórico (preços absurdos), às vezes em pânico (preços de liquidação). A grande lição: o Sr. Mercado existe para servir a você, nunca para guiar seu humor ou obrigar você a negociar.',
+    example:
+      'Se uma boa empresa ou ETF cai 15% numa semana de manchetes assustadoras sem mudar seus fundamentos, é apenas o Sr. Mercado de mau humor — você não é obrigado a vender no susto.',
+    relatedTopicId: 'perfil-objetivos',
+  },
+  {
+    id: 'investidor-defensivo',
+    term: 'Investidor Defensivo vs. Empreendedor',
+    aliases: ['investidor defensivo', 'investidor empreendedor', 'passivo vs ativo'],
+    category: 'Mercado e Instituições',
+    shortDefinition:
+      'Divisão criada por Benjamin Graham baseada em tempo e dedicação — não em riqueza ou coragem para correr risco.',
+    fullDefinition:
+      'O Investidor Defensivo (passivo) busca simplicidade, proteção contra erros graves e resultados sólidos dedicando pouquíssimo tempo (ex: renda fixa segura + fundos de índice/ETFs no piloto automático). Já o Investidor Empreendedor (ativo) trata os investimentos como um segundo trabalho analítico, estudando balanços e relatórios por horas semanais. A maioria das pessoas ocupadas tem mais sucesso sendo um excelente investidor defensivo.',
+    example:
+      'Um médico, programador ou professor sem tempo para analisar balanços trimestrais tende a construir mais patrimônio com uma carteira defensiva simples e barata do que tentando escolher ações individuais na pressa.',
     relatedTopicId: 'perfil-objetivos',
   },
   {
